@@ -30,7 +30,8 @@ Sihirli Askı, dolabınızı cebinize taşıyan, yapay zeka destekli bir kişise
 - **AI Engine:** Google Gemini API
 - **Analiz:** Open-Meteo Weather API & PaletteGenerator
 
-##📈 Sürdürülebilirlik Skoru
+## 📈 Sürdürülebilirlik Skoru
+
 Sihirli Askı, "hızlı moda" tüketimini azaltmak için kullanıcılarına Dolap Karnesi ile aktif kullanım oranlarını gösterir ve dolaplarını verimli kullanmalarını teşvik eder.
 
 Sihirli Askı - Dolabınızı Akıllandırın.
